@@ -1,20 +1,21 @@
 ### 👋 About Me
-Backend/full-stack engineer who likes systems that actually have to work. Currently building safety-critical infrastructure for Indian Railways.
 
-Comfortable across the stack, but backend architecture, APIs, and system design are where I go deep.
+Software Engineer focused on backend systems, APIs, and production-grade software. Currently building safety-critical railway signaling and anti-collision systems at Vassar Labs.
 
-🔭 Currently working on
-Railway signaling & anti-collision systems at Vassar Labs
-Django, PostgreSQL, and distributed processing
+Comfortable across the stack, with a particular interest in backend architecture, asynchronous systems, and system design.
 
-🤝 Open to collaborate on
-Backend/API-heavy projects, system design, and scalable full-stack products
+🔭 **Currently working on**
+Railway signaling & anti-collision systems at Vassar Labs, working with Django, PostgreSQL, REST APIs, and full-stack systems.
 
-🌱 Currently learning
-Distributed systems, async architectures, and sharpening backend fundamentals
+🤝 **Open to collaborate on**
+Backend/API-heavy projects, system design, and scalable software products.
 
-⚡ Fun fact
-750+ DSA problems solved and still not bored of it. 24 hours a day remains my biggest bottleneck.
+🌱 **Currently learning**
+Distributed systems fundamentals, async architectures, and deeper backend engineering.
+
+⚡ **Fun fact**
+750+ DSA problems solved and still not bored of it. Apparently, 24 hours a day is still not enough.
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/arya-mahesh-bhiwapurkar-b52577162/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arya.bhiwapurkar@gmail.com) 
