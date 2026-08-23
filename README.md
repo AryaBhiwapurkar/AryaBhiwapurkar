@@ -1,8 +1,7 @@
 ### 👋 About Me
+Backend/full-stack engineer who likes systems that actually have to work. Currently building safety-critical infrastructure for Indian Railways.
 
-Backend/full-stack engineer who likes systems that actually have to work — currently 
-building safety-critical infra for Indian Railways. Comfortable across the stack, 
-but backend architecture, APIs, and system design are where I go deep.
+Comfortable across the stack, but backend architecture, APIs, and system design are where I go deep.
 
 🔭 Currently working on
 Railway signaling & anti-collision systems at Vassar Labs
