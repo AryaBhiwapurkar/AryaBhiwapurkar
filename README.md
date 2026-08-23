@@ -1,18 +1,17 @@
-# 💫 About Me:
-🔭 I'm currently working on ...
-Railways anti-collision system at Vassar Labs + juggling multiple side projects (online judges, AI scrapers, RAG bots... the list keeps growing)
+### 👋 About Me
 
-🤝 I'm looking to collaborate on ...
-Backend / API projects and LLM / AI Agent systems, especially things that solve real problems
+Backend/full-stack engineer who likes systems that actually have to work — currently 
+building safety-critical infra for Indian Railways. Comfortable across the stack, 
+but backend architecture, APIs, and system design are where I go deep.
 
-🌱 I'm currently learning ...
-LLM internals, RAG pipelines, and AI Agents, figuring out how to build systems that actually reason
-
-💬 Ask me about ...
-Django REST APIs, Docker-based architectures, async systems, or competitive programming
-
-⚡ Fun fact ...
-Interested in everything: distributed systems, AI agents, compilers, you name it. The only problem? 24 hours is a terrible limit.
+🔭 **Currently working on** — Railway signaling & anti-collision systems (Vassar Labs) 
+   — Django, PostgreSQL, distributed processing
+🤝 **Open to collaborate on** — Backend/API-heavy projects, system design, and 
+   full-stack products that need to scale
+🌱 **Currently learning** — Distributed systems design, async architectures, and 
+   sharpening backend fundamentals
+⚡ **Fun fact** — 750+ DSA problems solved and still not bored of it. 24 hours a day 
+   remains my biggest bottleneck.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/arya-mahesh-bhiwapurkar-b52577162/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arya.bhiwapurkar@gmail.com) 
